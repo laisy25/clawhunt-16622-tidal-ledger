@@ -1,0 +1,23 @@
+﻿
+> tidal-ledger@0.1.0 test
+> node --test tests/core.test.mjs
+
+✔ level data is coherent, navigable, and free of spawn collisions (5.5446ms)
+✔ player moves at normalised speed and cannot enter a blocker (2.2408ms)
+✔ crouching is slower, quieter, and harder to see (2.026ms)
+✔ vision cone, line-of-sight occlusion, and peripheral awareness work (1.386ms)
+✔ detection fills to an alarm and losing sight makes it decay (1.1673ms)
+✔ a thrown decoy spends a charge, lands, and pulls a guard to the sound (2.7307ms)
+✔ interaction must be held; extraction is gated by all ledgers (1.8303ms)
+✔ pause freezes time and input, and restart creates a clean deterministic run (1.3766ms)
+✔ two identical input scripts produce byte-identical rule states (4.6698ms)
+✔ the reference level has a verified alarm-free S-rank walkthrough (10.0878ms)
+✔ collision and sight primitives handle corners and exact edges (0.2524ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 170.7429

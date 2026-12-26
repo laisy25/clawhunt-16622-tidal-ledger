@@ -1,0 +1,11 @@
+﻿Environment snapshot
+Generated: 2026-12-27T04:16:14.2490520+08:00
+OS: Microsoft Windows 11 家庭版 中文版 Microsoft Windows NT 10.0.26300.0
+Node: v24.14.0
+npm: 11.9.0
+PowerShell: 5.1.26100.10248
+PlayCanvas: 2.25.0
+Vite: 8.4.6
+playwright-core: 1.66.1
+Chrome (headless test): 159.0.8154.113
+

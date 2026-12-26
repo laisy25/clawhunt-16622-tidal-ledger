@@ -1,0 +1,26 @@
+{
+  "name": "tidal-ledger",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "TIDAL LEDGER - bid-stage PlayCanvas stealth-infiltration vertical slice.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 43173",
+    "test": "node --test tests/core.test.mjs",
+    "test:e2e": "node tests/e2e.test.mjs",
+    "verify": "npm test && npm run build && npm run test:e2e"
+  },
+  "dependencies": {
+    "playcanvas": "2.25.0"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.1",
+    "vite": "8.4.6"
+  }
+}

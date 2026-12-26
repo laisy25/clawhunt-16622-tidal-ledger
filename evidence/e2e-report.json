@@ -1,0 +1,99 @@
+{
+  "status": "PASS",
+  "generatedAt": "2026-12-26T20:20:18.255Z",
+  "browser": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+  "viewport": "1280x800",
+  "base": "http://127.0.0.1:65019/",
+  "checks": [
+    "PlayCanvas ready with WebGL canvas",
+    "title overlay + Chinese title",
+    "HUD visible after start",
+    "real W key moves player north",
+    "Shift+W sets crouched and keeps moving",
+    "R spends one decoy and creates a landed/flying decoy entity",
+    "P freezes game clock and shows pause screen",
+    "P resumes and time advances",
+    "title and gameplay screenshots > 30 KB",
+    "complete 67-action walkthrough reaches the result UI in the browser (fixed-step ?test=1 reactor)",
+    "result screenshot > 30 KB",
+    "zero external requests, page errors, console errors, HTTP errors"
+  ],
+  "steps": [
+    {
+      "name": "title",
+      "title": "潮汐暗档"
+    },
+    {
+      "name": "start",
+      "player": {
+        "x": 1.35,
+        "z": 10.95,
+        "crouched": false,
+        "facingX": 0,
+        "facingZ": -1,
+        "heading": 3.141592653589793
+      },
+      "guards": 3
+    },
+    {
+      "name": "walk",
+      "dz": 1.6800000000000068,
+      "player": {
+        "x": 1.35,
+        "z": 9.269999999999992,
+        "crouched": false,
+        "facingX": 0,
+        "facingZ": -1,
+        "heading": 3.141592653589793
+      }
+    },
+    {
+      "name": "crouch",
+      "player": {
+        "x": 1.35,
+        "z": 8.753333333333334,
+        "crouched": true,
+        "facingX": 0,
+        "facingZ": -1,
+        "heading": 3.141592653589793
+      }
+    },
+    {
+      "name": "decoy",
+      "decoysLeft": 1,
+      "decoy": {
+        "fromX": 1.35,
+        "fromZ": 8.753333333333334,
+        "x": 1.35,
+        "z": 3.373333333333335,
+        "state": "landed",
+        "landAt": 1.5900000000000005,
+        "landedAt": 1.5999999999999992
+      }
+    },
+    {
+      "name": "pause",
+      "time": 1.866666666666665
+    },
+    {
+      "name": "resume",
+      "time": 2.1833333333333305
+    },
+    {
+      "name": "browserWinReplay",
+      "method": "fixed 60 Hz browser rule replay via ?test=1",
+      "time": 13.283333333333573,
+      "winRank": "S",
+      "chips": 3,
+      "alarms": 0,
+      "resultTitle": "档案已带出 · S 级"
+    }
+  ],
+  "diagnostics": {
+    "consoleErrors": [],
+    "pageErrors": [],
+    "blockedRequests": [],
+    "failedRequests": [],
+    "badResponses": []
+  }
+}

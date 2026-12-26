@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="data:," />
+    <title>TIDAL LEDGER / 潮汐暗档</title>
+    <script type="module" crossorigin src="./assets/index-Bjx986VY.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BPWh6SsN.css">
+  </head>
+  <body>
+    <main id="stage">
+      <canvas id="game" aria-label="TIDAL LEDGER 3D stealth playfield"></canvas>
+      <div id="grain" aria-hidden="true"></div>
+
+      <header id="hud" class="hud is-hidden" aria-label="任务状态">
+        <div class="hud-brand">
+          <span class="eyebrow">PIER 07 / NIGHT SHIFT</span>
+          <strong>潮汐暗档</strong>
+        </div>
+        <div class="hud-stats">
+          <div class="stat">
+            <span class="stat-label">档案芯片</span>
+            <strong id="hud-chips">0 / 3</strong>
+          </div>
+          <div class="stat">
+            <span class="stat-label">诱饵</span>
+            <strong id="hud-decoys">2</strong>
+          </div>
+          <div class="stat stat-wide">
+            <span class="stat-label">最高警觉</span>
+            <div class="meter" aria-hidden="true"><i id="hud-meter-fill"></i></div>
+            <strong id="hud-alert">0%</strong>
+          </div>
+          <div class="stat">
+            <span class="stat-label">耗时</span>
+            <strong id="hud-time">00:00.0</strong>
+          </div>
+        </div>
+      </header>
+
+      <div id="prompt" class="prompt is-hidden" aria-live="polite"></div>
+
+      <section id="title-screen" class="screen" aria-labelledby="title-heading">
+        <div class="screen-card title-card">
+          <p class="eyebrow">A PLAYCANVAS STEALTH STUDY</p>
+          <h1 id="title-heading"><span>潮汐</span>暗档</h1>
+          <p class="title-en">TIDAL LEDGER <i>/</i> PIER 07</p>
+          <p class="lede">
+            夜班交接前，潜入北堤档案室，复制三枚航运账目芯片，再从东北侧装卸口撤离。
+            守卫的视锥、声音和你的每一步，都会留下痕迹。
+          </p>
+          <div class="mission-grid">
+            <div><span>01</span>复制 3 枚账目芯片</div>
+            <div><span>02</span>避开视锥与脚步声</div>
+            <div><span>03</span>从 EXFIL 撤离</div>
+          </div>
+          <button id="btn-start" class="btn btn-primary" type="button">开始潜入 <kbd>Enter</kbd></button>
+          <p class="fineprint">单次警报即失败。可用 2 枚诱饵制造声响。桌面键鼠、无需联网。</p>
+        </div>
+        <aside class="controls-card" aria-label="操作说明">
+          <p class="eyebrow">CONTROLS</p>
+          <dl>
+            <div><dt><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></dt><dd>移动</dd></div>
+            <div><dt><kbd>Shift</kbd></dt><dd>蹲伏（更慢、更难被看见、更安静）</dd></div>
+            <div><dt><kbd>E</kbd></dt><dd>按住复制档案</dd></div>
+            <div><dt><kbd>R</kbd></dt><dd>朝面向掷出诱饵</dd></div>
+            <div><dt><kbd>P</kbd></dt><dd>暂停 / 继续</dd></div>
+          </dl>
+        </aside>
+      </section>
+
+      <section id="pause-screen" class="screen screen-dim is-hidden" aria-label="已暂停">
+        <div class="screen-card compact-card">
+          <p class="eyebrow">HOLD</p>
+          <h2>暂停</h2>
+          <p>按 <kbd>P</kbd> 继续。计时与守卫均已冻结。</p>
+          <button id="btn-resume" class="btn" type="button">继续潜入</button>
+        </div>
+      </section>
+
+      <section id="result-screen" class="screen screen-dim is-hidden" aria-labelledby="result-title">
+        <div class="screen-card compact-card result-card">
+          <p class="eyebrow" id="result-kicker">MISSION COMPLETE</p>
+          <h2 id="result-title">档案已带出</h2>
+          <p id="result-copy"></p>
+          <div class="result-stats">
+            <div><span>芯片</span><strong id="result-chips">3 / 3</strong></div>
+            <div><span>耗时</span><strong id="result-time">00:00.0</strong></div>
+            <div><span>诱饵消耗</span><strong id="result-decoys">0</strong></div>
+          </div>
+          <button id="btn-restart" class="btn btn-primary" type="button">重新潜入 <kbd>Enter</kbd></button>
+        </div>
+      </section>
+
+      <div id="loading" class="loading">正在加载 PlayCanvas 场景 <span>...</span></div>
+    </main>
+  </body>
+</html>

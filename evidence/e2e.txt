@@ -1,0 +1,23 @@
+﻿
+> tidal-ledger@0.1.0 test:e2e
+> node tests/e2e.test.mjs
+
+{
+  "status": "PASS",
+  "steps": [
+    "title",
+    "start",
+    "walk",
+    "crouch",
+    "decoy",
+    "pause",
+    "resume",
+    "browserWinReplay"
+  ],
+  "screenshots": [
+    "01-title.png",
+    "02-gameplay.png",
+    "03-paused.png",
+    "04-result.png"
+  ]
+}
